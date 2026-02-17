@@ -9,7 +9,7 @@
 
 # Core Async/gRPC
 aiogrpc==1.8
-grpcio==1.66.0
+grpcio==1.66.2
 protobuf==5.29.4
 
 # Web Framework - FastAPI (Primary)
@@ -43,7 +43,7 @@ pymavlink==2.4.41
 
 # Geospatial
 geographiclib==2.0
-pyproj==3.6.1
+pyproj==3.7.2
 pymap3d>=2.9.0
 NavPy==1.0
 
